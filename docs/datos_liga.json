@@ -1,16 +1,9 @@
 {
   "temporada": "2026-2027",
   "categoria": "INFANTIL FEMENINO F11 GRUPO 2",
-  "actualizado": "2026-11-30T00:07:22+00:00",
+  "actualizado": "2026-12-02T21:57:56+00:00",
   "ultimos_cambios": [
-    "J8: A.D. LA MECA DE RIVAS - C.D. GETAFE FEMENINO 'A': resultado confirmado en el calendario de la RFFM",
-    "J8: A.D. PIQUEÑAS - C.D. NUEVO BOADILLA: resultado confirmado en el calendario de la RFFM",
-    "J8: C.D.A. NAVALCARNERO - C.D. RIVAS JARAMA: resultado confirmado en el calendario de la RFFM",
-    "J8: CLUB DE FUTBOL GETAFE FÉMINAS - CDE ARANJUEZ CFF: resultado confirmado en el calendario de la RFFM",
-    "J8: S.A.D. FUNDACION RAYO VALLECANO - C.F. POZUELO DE ALARCON: hora 12:00 → 12:05",
-    "J8: S.A.D. FUNDACION RAYO VALLECANO - C.F. POZUELO DE ALARCON: resultado confirmado en el calendario de la RFFM",
-    "J8: A.D. ESCUELA DE FUTBOL DE CARABANCHEL - CDB UNION DEPORTIVA ARGANZUELA: resultado confirmado en el calendario de la RFFM",
-    "J8: C.D. LEGANES S.A.D. - C.D. FUENLABRADA ATLANTIS 'A': resultado confirmado en el calendario de la RFFM"
+    "J9: C.D. RIVAS JARAMA - A.D. PIQUEÑAS: hora — → 16:00"
   ],
   "fuente": "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26748876&grupo=27505221&jornada=1",
   "origen_datos": "next_data",
@@ -715,7 +708,7 @@
     {
       "jornada": 9,
       "fecha": "2026-12-12",
-      "hora": null,
+      "hora": "16:00",
       "equipo_local": "C.D. RIVAS JARAMA",
       "equipo_visitante": "A.D. PIQUEÑAS",
       "resultado_local": null,
