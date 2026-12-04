@@ -1,9 +1,11 @@
 {
   "temporada": "2026-2027",
   "categoria": "INFANTIL FEMENINO F11 GRUPO 2",
-  "actualizado": "2026-12-02T21:57:56+00:00",
+  "actualizado": "2026-12-04T10:46:36+00:00",
   "ultimos_cambios": [
-    "J9: C.D. RIVAS JARAMA - A.D. PIQUEÑAS: hora — → 16:00"
+    "J9: CDE ARANJUEZ CFF - A.D. LA MECA DE RIVAS: fecha 2026-12-12 → 2026-12-13",
+    "J9: CDE ARANJUEZ CFF - A.D. LA MECA DE RIVAS: hora — → 10:30",
+    "J9: CDE ARANJUEZ CFF - A.D. LA MECA DE RIVAS: campo ARANJUEZ - LAS OLIVAS (HA)(HA) → ARANJUEZ - PVO. LA MONTAÑA (H.A.)(HA)"
   ],
   "fuente": "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26748876&grupo=27505221&jornada=1",
   "origen_datos": "next_data",
@@ -733,18 +735,6 @@
       "jornada": 9,
       "fecha": "2026-12-12",
       "hora": null,
-      "equipo_local": "CDE ARANJUEZ CFF",
-      "equipo_visitante": "A.D. LA MECA DE RIVAS",
-      "resultado_local": null,
-      "resultado_visitante": null,
-      "campo": "ARANJUEZ - LAS OLIVAS (HA)(HA)",
-      "acta": null,
-      "cod_acta": "5700621"
-    },
-    {
-      "jornada": 9,
-      "fecha": "2026-12-12",
-      "hora": null,
       "equipo_local": "S.A.D. FUNDACION RAYO VALLECANO",
       "equipo_visitante": "C.D.A. NAVALCARNERO",
       "resultado_local": null,
@@ -764,6 +754,18 @@
       "campo": "BOADILLA - PVO. MUNICIPAL ANGEL NIETO 3 (HA)(HA)",
       "acta": null,
       "cod_acta": "5700620"
+    },
+    {
+      "jornada": 9,
+      "fecha": "2026-12-13",
+      "hora": "10:30",
+      "equipo_local": "CDE ARANJUEZ CFF",
+      "equipo_visitante": "A.D. LA MECA DE RIVAS",
+      "resultado_local": null,
+      "resultado_visitante": null,
+      "campo": "ARANJUEZ - PVO. LA MONTAÑA (H.A.)(HA)",
+      "acta": null,
+      "cod_acta": "5700621"
     },
     {
       "jornada": 10,
