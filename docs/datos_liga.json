@@ -1,10 +1,12 @@
 {
   "temporada": "2026-2027",
   "categoria": "INFANTIL FEMENINO F11 GRUPO 2",
-  "actualizado": "2026-12-04T19:28:42+00:00",
+  "actualizado": "2026-12-07T04:37:00+00:00",
   "ultimos_cambios": [
-    "J9: S.A.D. FUNDACION RAYO VALLECANO - C.D.A. NAVALCARNERO: hora — → 11:00",
-    "J9: S.A.D. FUNDACION RAYO VALLECANO - C.D.A. NAVALCARNERO: campo CIUDAD DPTVA. FUND. RAYO VALLECANO 1 (HA)(HA) → CIUDAD DPTVA. FUND. RAYO VALLECANO 3 (HA)(HA)"
+    "J9: C.D. FUENLABRADA ATLANTIS 'A' - A.D. ESCUELA DE FUTBOL DE CARABANCHEL: hora — → 15:15",
+    "J9: C.D. GETAFE FEMENINO 'A' - C.D. LEGANES S.A.D.: hora — → 13:30",
+    "J9: C.D. GETAFE FEMENINO 'A' - C.D. LEGANES S.A.D.: campo GETAFE - ALHONDIGA SECTOR III 1 (HA)(HA) → GETAFE - ALHONDIGA SECTOR III 2 (HA) (HA)",
+    "J9: C.D. RIVAS JARAMA - A.D. PIQUEÑAS: hora 16:00 → 09:00"
   ],
   "fuente": "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26748876&grupo=27505221&jornada=1",
   "origen_datos": "next_data",
@@ -685,7 +687,7 @@
     {
       "jornada": 9,
       "fecha": "2026-12-12",
-      "hora": null,
+      "hora": "15:15",
       "equipo_local": "C.D. FUENLABRADA ATLANTIS 'A'",
       "equipo_visitante": "A.D. ESCUELA DE FUTBOL DE CARABANCHEL",
       "resultado_local": null,
@@ -697,19 +699,19 @@
     {
       "jornada": 9,
       "fecha": "2026-12-12",
-      "hora": null,
+      "hora": "13:30",
       "equipo_local": "C.D. GETAFE FEMENINO 'A'",
       "equipo_visitante": "C.D. LEGANES S.A.D.",
       "resultado_local": null,
       "resultado_visitante": null,
-      "campo": "GETAFE - ALHONDIGA SECTOR III 1 (HA)(HA)",
+      "campo": "GETAFE - ALHONDIGA SECTOR III 2 (HA) (HA)",
       "acta": null,
       "cod_acta": "5700622"
     },
     {
       "jornada": 9,
       "fecha": "2026-12-12",
-      "hora": "16:00",
+      "hora": "09:00",
       "equipo_local": "C.D. RIVAS JARAMA",
       "equipo_visitante": "A.D. PIQUEÑAS",
       "resultado_local": null,
