@@ -1,12 +1,10 @@
 {
   "temporada": "2026-2027",
   "categoria": "INFANTIL FEMENINO F11 GRUPO 2",
-  "actualizado": "2026-12-07T04:37:00+00:00",
+  "actualizado": "2026-12-09T15:20:05+00:00",
   "ultimos_cambios": [
-    "J9: C.D. FUENLABRADA ATLANTIS 'A' - A.D. ESCUELA DE FUTBOL DE CARABANCHEL: hora — → 15:15",
-    "J9: C.D. GETAFE FEMENINO 'A' - C.D. LEGANES S.A.D.: hora — → 13:30",
-    "J9: C.D. GETAFE FEMENINO 'A' - C.D. LEGANES S.A.D.: campo GETAFE - ALHONDIGA SECTOR III 1 (HA)(HA) → GETAFE - ALHONDIGA SECTOR III 2 (HA) (HA)",
-    "J9: C.D. RIVAS JARAMA - A.D. PIQUEÑAS: hora 16:00 → 09:00"
+    "J10: CLUB DE FUTBOL GETAFE FÉMINAS - C.D. RIVAS JARAMA: hora — → 12:00",
+    "J10: CLUB DE FUTBOL GETAFE FÉMINAS - C.D. RIVAS JARAMA: campo GETAFE - ALHONDIGA SECTOR III 1 (HA)(HA) → GETAFE - ALHONDIGA SECTOR III 2 (HA) (HA)"
   ],
   "fuente": "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26748876&grupo=27505221&jornada=1",
   "origen_datos": "next_data",
@@ -843,12 +841,12 @@
     {
       "jornada": 10,
       "fecha": "2026-12-19",
-      "hora": null,
+      "hora": "12:00",
       "equipo_local": "CLUB DE FUTBOL GETAFE FÉMINAS",
       "equipo_visitante": "C.D. RIVAS JARAMA",
       "resultado_local": null,
       "resultado_visitante": null,
-      "campo": "GETAFE - ALHONDIGA SECTOR III 1 (HA)(HA)",
+      "campo": "GETAFE - ALHONDIGA SECTOR III 2 (HA) (HA)",
       "acta": null,
       "cod_acta": "5700627"
     },
