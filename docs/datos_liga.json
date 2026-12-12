@@ -1,9 +1,9 @@
 {
   "temporada": "2026-2027",
   "categoria": "INFANTIL FEMENINO F11 GRUPO 2",
-  "actualizado": "2026-12-12T04:30:56+00:00",
+  "actualizado": "2026-12-12T20:08:12+00:00",
   "ultimos_cambios": [
-    "J10: C.D. LEGANES S.A.D. - CDE ARANJUEZ CFF: hora — → 18:45"
+    "Clasificación actualizada"
   ],
   "fuente": "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26748876&grupo=27505221&jornada=1",
   "origen_datos": "next_data",
@@ -2197,58 +2197,58 @@
   "clasificacion": [
     {
       "equipo": "C.D. LEGANES S.A.D.",
-      "puntos": 24,
+      "puntos": 25,
       "posicion": 1,
-      "pj": 8,
+      "pj": 9,
       "pg": 8,
-      "pe": 0,
+      "pe": 1,
       "pp": 0,
       "gf": 64,
       "gc": 1
     },
     {
       "equipo": "C.D. GETAFE FEMENINO 'A'",
-      "puntos": 22,
+      "puntos": 23,
       "posicion": 2,
-      "pj": 8,
+      "pj": 9,
       "pg": 7,
-      "pe": 1,
+      "pe": 2,
       "pp": 0,
       "gf": 71,
       "gc": 2
     },
     {
       "equipo": "A.D. ESCUELA DE FUTBOL DE CARABANCHEL",
-      "puntos": 18,
+      "puntos": 21,
       "posicion": 3,
-      "pj": 8,
-      "pg": 6,
+      "pj": 9,
+      "pg": 7,
       "pe": 0,
       "pp": 2,
-      "gf": 38,
-      "gc": 14
+      "gf": 44,
+      "gc": 16
+    },
+    {
+      "equipo": "S.A.D. FUNDACION RAYO VALLECANO",
+      "puntos": 18,
+      "posicion": 4,
+      "pj": 9,
+      "pg": 6,
+      "pe": 0,
+      "pp": 3,
+      "gf": 36,
+      "gc": 18
     },
     {
       "equipo": "CLUB DE FUTBOL GETAFE FÉMINAS",
       "puntos": 16,
-      "posicion": 4,
+      "posicion": 5,
       "pj": 8,
       "pg": 5,
       "pe": 1,
       "pp": 2,
       "gf": 19,
       "gc": 7
-    },
-    {
-      "equipo": "S.A.D. FUNDACION RAYO VALLECANO",
-      "puntos": 15,
-      "posicion": 5,
-      "pj": 8,
-      "pg": 5,
-      "pe": 0,
-      "pp": 3,
-      "gf": 30,
-      "gc": 17
     },
     {
       "equipo": "C.D. NUEVO BOADILLA",
@@ -2287,12 +2287,12 @@
       "equipo": "C.D. FUENLABRADA ATLANTIS 'A'",
       "puntos": 10,
       "posicion": 9,
-      "pj": 8,
+      "pj": 9,
       "pg": 3,
       "pe": 1,
-      "pp": 4,
-      "gf": 28,
-      "gc": 12
+      "pp": 5,
+      "gf": 30,
+      "gc": 18
     },
     {
       "equipo": "CDE ARANJUEZ CFF",
@@ -2320,34 +2320,34 @@
       "equipo": "C.D.A. NAVALCARNERO",
       "puntos": 4,
       "posicion": 12,
-      "pj": 8,
+      "pj": 9,
       "pg": 1,
       "pe": 1,
-      "pp": 6,
-      "gf": 10,
-      "gc": 55
+      "pp": 7,
+      "gf": 11,
+      "gc": 61
     },
     {
       "equipo": "C.D. RIVAS JARAMA",
-      "puntos": 1,
+      "puntos": 2,
       "posicion": 13,
-      "pj": 8,
+      "pj": 9,
       "pg": 0,
-      "pe": 1,
+      "pe": 2,
       "pp": 7,
-      "gf": 7,
-      "gc": 57
+      "gf": 8,
+      "gc": 58
     },
     {
       "equipo": "A.D. PIQUEÑAS",
-      "puntos": 0,
+      "puntos": 1,
       "posicion": 14,
-      "pj": 8,
+      "pj": 9,
       "pg": 0,
-      "pe": 0,
+      "pe": 1,
       "pp": 8,
-      "gf": 1,
-      "gc": 83
+      "gf": 2,
+      "gc": 84
     }
   ],
   "escudos": {
