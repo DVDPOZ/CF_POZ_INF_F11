@@ -1,9 +1,9 @@
 {
   "temporada": "2026-2027",
   "categoria": "INFANTIL FEMENINO F11 GRUPO 2",
-  "actualizado": "2026-12-10T05:50:52+00:00",
+  "actualizado": "2026-12-12T04:30:56+00:00",
   "ultimos_cambios": [
-    "J10: A.D. LA MECA DE RIVAS - C.D. NUEVO BOADILLA: hora — → 09:15"
+    "J10: C.D. LEGANES S.A.D. - CDE ARANJUEZ CFF: hora — → 18:45"
   ],
   "fuente": "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26748876&grupo=27505221&jornada=1",
   "origen_datos": "next_data",
@@ -804,7 +804,7 @@
     {
       "jornada": 10,
       "fecha": "2026-12-19",
-      "hora": null,
+      "hora": "18:45",
       "equipo_local": "C.D. LEGANES S.A.D.",
       "equipo_visitante": "CDE ARANJUEZ CFF",
       "resultado_local": null,
